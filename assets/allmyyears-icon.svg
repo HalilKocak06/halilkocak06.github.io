@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Source of the app icon: an open notebook with an A across its pages,
+       earlier years stacked below it and a bookmark ribbon. The iOS and legacy
+       Android PNGs are rendered from it. Android's ic_launcher_*.xml vectors
+       repeat these paths and colors. -->
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6250"/><stop offset="1" stop-color="#1B3C30"/></linearGradient>
+    <linearGradient id="left" gradientUnits="userSpaceOnUse" x1="176" x2="512" y1="0" y2="0"><stop offset="0" stop-color="#FFFDF8"/><stop offset="0.55" stop-color="#F6F1E6"/><stop offset="1" stop-color="#D3CAB7"/></linearGradient>
+    <linearGradient id="right" gradientUnits="userSpaceOnUse" x1="512" x2="848" y1="0" y2="0"><stop offset="0" stop-color="#EBE4D4"/><stop offset="0.35" stop-color="#FBF8F0"/><stop offset="1" stop-color="#FFFDF8"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <g transform="translate(512 540) scale(0.96) translate(-512 -578)">
+    <path fill="#5E8B77" d="M176 346 Q176 314 208 314 C346 314 462 350 512 428 L512 888 C462 816 346 784 208 784 Q176 784 176 752 Z"/>
+    <path fill="#6C9883" d="M848 346 Q848 314 816 314 C678 314 562 350 512 428 L512 888 C562 816 678 784 816 784 Q848 784 848 752 Z"/>
+    <path fill="#8FB3A0" d="M176 302 Q176 270 208 270 C346 270 462 306 512 384 L512 844 C462 772 346 740 208 740 Q176 740 176 708 Z"/>
+    <path fill="#A3C4B3" d="M848 302 Q848 270 816 270 C678 270 562 306 512 384 L512 844 C562 772 678 740 816 740 Q848 740 848 708 Z"/>
+    <path fill="#DDBF8C" d="M474 700 H550 V930 L512 894 L474 930 Z"/>
+    <path fill="url(#left)" d="M176 258 Q176 226 208 226 C346 226 462 262 512 340 L512 800 C462 728 346 696 208 696 Q176 696 176 664 Z"/>
+    <path fill="url(#right)" d="M848 258 Q848 226 816 226 C678 226 562 262 512 340 L512 800 C562 728 678 696 816 696 Q848 696 848 664 Z"/>
+    <path fill="#22483A" d="M512 412 C500 402 486 394 470 388 L284 648 C318 649 350 653 380 660 L414 612 C450 619 484 632 512 654 L512 574 C495 566 475 560 454 556 L512 475 Z"/>
+    <path fill="#22483A" d="M512 412 C524 402 538 394 554 388 L740 648 C706 649 674 653 644 660 L610 612 C574 619 540 632 512 654 L512 574 C529 566 549 560 570 556 L512 475 Z"/>
+  </g>
+</svg>
